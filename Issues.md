@@ -13,3 +13,6 @@ Also worth noting that upspinserver downloads all the certs you have at letsencr
 ## Timeout event
 When transfering large files upspin kills the process and the following error is left in the server log.
 > dir/server.Watch: timeout sending event
+
+## Postnote
+There was something more, but i can't remember atm. Didn't find the issue tab in time and should have written it down.
