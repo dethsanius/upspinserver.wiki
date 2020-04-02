@@ -15,4 +15,4 @@ When transfering large files upspin kills the process and the following error is
 > dir/server.Watch: timeout sending event
 
 ## Postnote
-There was something more, but i can't remember atm. Didn't find the issue tab in time and should have written it down.
+There was something more, but i can't remember atm. Didn't find the issue tab in time and should have written it down elsewere.
